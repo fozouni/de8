@@ -1,10 +1,14 @@
-# 🚀 دوره مهندسی داده (DE8) — Data Engineering Course
+# دوره جامع مهندسی داده
+
+## Data Engineering Course; Focus on Security and Pipeline Deployment
 
 مخزن رسمی **هشتمین دوره جامع مهندسی داده** با تمرکز بر **امنیت (Security)** و **استقرار (Deployment)** پایپ‌لاین‌های داده.
 
 > 📌 **وضعیت فعلی:** در حال ثبت‌نام. کدها و محتویات دوره به مرور زمان و به ترتیب سرفصل‌ها به این مخزن افزوده می‌شوند.
 
-🔗 **ثبت‌نام و شرکت در دوره:** [https://www.m-fozouni.ir/de8/](https://www.m-fozouni.ir/de8/)
+🔗 **ثبت‌نام و شرکت در دوره:**
+
+ [https://www.m-fozouni.ir/de8/](https://www.m-fozouni.ir/de8/)
 
 ---
 
@@ -63,41 +67,25 @@ DE8/
 └── 35-Final-Project-Designing-a-Data-Platform
 ```
 
----
 
-## 📚 سرفصل‌ها
-
-| # | عنوان | موضوع |
-|---|-------|-------|
-| 01 | Intro | مبانی مهندسی داده |
-| 02 | Linux P1 | دستورات اصلی و WSL |
-| 03–05 | Docker P1–P3 | داکر، Docker Compose و امنیت Daemonless |
-| 06 | Cloud | مفاهیم ابری و S3 Sync |
-| 07 | Linux P2 💀 | امنیت IP-Tables |
-| 08–11 | Apache Airflow P1–P4 | پایپ‌لاین‌ها، Integrations و امنیت در Production |
-| 12–13 | GitHub Actions P1–P2 | Backup به S3 و تحلیل حملات |
-| 14–16 | PostgreSQL P1–P3 | مبانی، PostgREST، بکاپ و امنیت |
-| 17–22 | Apache Kafka P1–P6 | استریم، کلاسترینگ، Schema Registry، ksqlDB و SSL/ACL |
-| 23–29 | Apache Spark P1–P7 | Sourceها، Windowing، Watermarking و Join |
-| 30 | Delta Lake | معماری Lakehouse |
-| 31–34 | Kubernetes P1–P4 | Minikube، Helm، Kubeadm و Spark Operator |
-| 35 | Final Project | طراحی یک Data Platform کامل |
-
----
 
 ## ⚠️ نکته مهم
 
 > کدهای این مخزن **به مرور زمان** و همگام با پیشرفت دوره اضافه می‌شوند. اگر مبحثی هنوز در مخزن موجود نیست، به‌زودی و پس از برگزاری جلسه مربوطه در دسترس قرار خواهد گرفت.
 
----
+
 
 ## 🔗 لینک‌های مفید
 
-- 🌐 **وب‌سایت دوره:** [https://www.m-fozouni.ir/de8/](https://www.m-fozouni.ir/de8/)
+🌐 **وب‌سایت دوره:**
 
-- 📝 **مشاوره جهت ثبت‌نام:** [https://www.m-fozouni.ir/contact-me/](https://www.m-fozouni.ir/contact-me/)
+ [https://www.m-fozouni.ir/de8/](https://www.m-fozouni.ir/de8/)
 
----
+📝 **مشاوره جهت ثبت‌نام:**
+
+ [https://www.m-fozouni.ir/contact-me/](https://www.m-fozouni.ir/contact-me/)
+
+
 
 ## 📄 مجوز
 
