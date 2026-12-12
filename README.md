@@ -2,6 +2,14 @@
 
 ## Data Engineering Course; Focus on Security and Pipeline Deployment
 
+```html
+<p align="center">
+  <a href="https://www.m-fozouni.ir/de8/" target="_blank">
+    <img src="./pictures/de8.png" width="350" height="350">
+  </a>
+</p>
+```
+
 مخزن رسمی **هشتمین دوره جامع مهندسی داده** با تمرکز بر **امنیت (Security)** و **استقرار (Deployment)** پایپ‌لاین‌های داده.
 
 > 📌 **وضعیت فعلی:** در حال ثبت‌نام. کدها و محتویات دوره به مرور زمان و به ترتیب سرفصل‌ها به این مخزن افزوده می‌شوند.
